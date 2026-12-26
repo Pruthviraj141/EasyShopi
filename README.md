@@ -1,24 +1,23 @@
-# Easyshopi  (https://easyshopi.web.app/) 
+# EasyShopi
 
-Urban Elegance is a mobile-friendly e-commerce platform for women’s fashion — offering sarees, dresses, jewellery, and more.  
-Designed for local sellers to reach customers easily with a modern, elegant UI.
+A mobile-friendly online storefront for a local fashion seller, featuring sarees, dresses, jewellery and more. Customers browse the product catalogue, build a cart and send order enquiries through WhatsApp.
+
+[View the storefront](https://easyshopi.web.app/)
 
 ## Features
-- Mobile-first responsive design
-- Product categories: Sarees, Dresses, Jewellery
-- Easy cart and checkout flow
-- Search and filter options
-- Modern, elegant theme
 
-## Tech Stack
-- **UI Design:** Uizard
-- **Frontend:** React.js / Next.js
-- **Backend:** Node.js + Express.js
-- **Database:** MongoDB / Firebase
-- **Hosting:** Vercel / Netlify
+- Responsive catalogue with category filters and product images
+- Cart saved in the browser and WhatsApp-based ordering
+- Admin login and dashboard for adding, editing and removing products
+- Product data in Firebase Firestore and image uploads through Cloudinary
 
-## Project Goals
-- Provide a beautiful and simple shopping experience
-- Highlight local seller’s products
-- Focus on speed and ease of use for mobile customers
+## Run locally
 
+```bash
+npm install
+npm start
+```
+
+Configure a Firebase project in `src/firebase.js` and your Cloudinary settings in `src/AdminPanel.js` if running your own instance.
+
+**Stack:** React, Tailwind CSS, Framer Motion, Firebase Authentication, Firestore, Cloudinary, Firebase Hosting.
